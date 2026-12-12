@@ -28,11 +28,7 @@ I build **[Disdock](https://github.com/fpvs60/disdock)** — a free, open-source
 
 **Built with**
 
-<img src="https://img.shields.io/badge/C%23-WPF_desktop_app-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C# / WPF">
-<img src="https://img.shields.io/badge/Go-server_agent-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/Linux-systemd_sandboxing-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/SSH-private_tunnel-182B2A?style=flat-square&logo=openssh&logoColor=white" alt="SSH">
-<img src="https://img.shields.io/badge/GitHub_Actions-CI_on_real_systemd-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<p><img src="https://img.shields.io/badge/C%23-WPF_desktop_app-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C# / WPF"> <img src="https://img.shields.io/badge/Go-server_agent-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/Linux-systemd_sandboxing-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/SSH-private_tunnel-182B2A?style=flat-square&logo=openssh&logoColor=white" alt="SSH"> <img src="https://img.shields.io/badge/GitHub_Actions-CI_on_real_systemd-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> </p>
 
 ## 🔭 Currently
 
